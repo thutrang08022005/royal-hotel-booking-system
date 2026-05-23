@@ -28,3 +28,13 @@ appsettings.*.json
 # Ignore launchSettings (contains environment variables with API keys)
 **/Properties/launchSettings.json
 
+
+.vscode/
+.DS_Store
+**/.DS_Store
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+node_modules/
