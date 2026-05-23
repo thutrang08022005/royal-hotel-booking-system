@@ -107,7 +107,6 @@ Dự án được phát triển cho mục đích học tập và nghiên cứu.
 ---
 
 ## 📞 Liên hệ
-- **Email**: chudinhminhquan1002@gmail.com
-- **GitHub**: [chudinhminhquan](https://github.com/chudinhminhquan)
+- **Email**: tthuuttrangg08022005@gmail.com
 
 **Happy Coding! 🚀**
